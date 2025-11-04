@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Plantify-Smart-Online-Plant-Shop/static/css/main.94ef13b2.css",
+    "main.js": "/Plantify-Smart-Online-Plant-Shop/static/js/main.860f7413.js",
+    "index.html": "/Plantify-Smart-Online-Plant-Shop/index.html",
+    "main.94ef13b2.css.map": "/Plantify-Smart-Online-Plant-Shop/static/css/main.94ef13b2.css.map",
+    "main.860f7413.js.map": "/Plantify-Smart-Online-Plant-Shop/static/js/main.860f7413.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.94ef13b2.css",
+    "static/js/main.860f7413.js"
+  ]
+}
